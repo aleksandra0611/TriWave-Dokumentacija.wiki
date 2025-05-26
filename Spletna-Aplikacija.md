@@ -1,0 +1,1 @@
+Celotna dokumentacija za spletno aplikacijo in njeno delovanje ter uporabo lahko najdemo na tej povezavi: [Dokumentacija](https://github.com/aleksandra0611/TriWave-Dokumentacija/blob/main/Prevajanje%20Programskih%20Jezikov/Dokumentacija.md)
