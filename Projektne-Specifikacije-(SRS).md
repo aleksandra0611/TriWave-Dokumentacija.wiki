@@ -1,5 +1,3 @@
-# Projektne specifikacije (SRS) - TriWave
-
 ## Kazalo vsebine
 1. [Uvod](#uvod)
 
