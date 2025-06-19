@@ -1,1 +1,0 @@
-Opis in definicijo ter uporabo našega domensko specifičnega jezika lahko najdemo na tej povezavi: [Dokumentacija](https://github.com/aleksandra0611/TriWave-Dokumentacija/blob/main/Prevajanje%20Programskih%20Jezikov/Dokumentacija.md)
