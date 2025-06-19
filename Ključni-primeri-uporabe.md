@@ -1,9 +1,9 @@
 ## Kazalo vsebine
-1. [Primer uporabe 1: Poslušanje radijske postaje](#primer-uporabe-1-poslusanje-radijske-postaje)
-2. [Primer uporabe 2: Dodajanje pesmi v Spotify seznam predvajanja](#primer-uporabe-2-dodajanje-pesmi-v-spotify-seznam-predvajanja)
-3. [Primer uporabe 3: Dodajanje postaje med priljubljene](#primer-uporabe-3-dodajanje-postaje-med-priljubljene)
-4. [Primer uporabe 4: Iskanje radijskih postaj po žanru](#primer-uporabe-4-iskanje-radijskih-postaj-po-zanru)
-5. [Primer uporabe 5: Ogled lokacije postaje na zemljevidu](#primer-uporabe-5-ogled-lokacije-postaje-na-zemljevidu)
+1. [Primer uporabe 1: Poslušanje radijske postaje](#1-primer-uporabe-1-poslušanje-radijske-postaje)
+2. [Primer uporabe 2: Dodajanje pesmi v Spotify seznam predvajanja](#2-primer-uporabe-2-dodajanje-pesmi-v-spotify-seznam-predvajanja)
+3. [Primer uporabe 3: Dodajanje postaje med priljubljene](#3-primer-uporabe-3-dodajanje-postaje-med-priljubljene)
+4. [Primer uporabe 4: Iskanje radijskih postaj po žanru](#4-primer-uporabe-4-iskanje-radijskih-postaj-po-žanru)
+5. [Primer uporabe 5: Ogled lokacije postaje na zemljevidu](#5-primer-uporabe-5-ogled-lokacije-postaje-na-zemljevidu)
 
 ## 1. Primer uporabe 1: Poslušanje radijske postaje
 ### Kaj uporabnik želi narediti
