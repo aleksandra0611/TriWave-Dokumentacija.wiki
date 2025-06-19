@@ -4,6 +4,7 @@
 3. [Namestitev strežnika (backend)](#namestitev-streznika-backend)
 4. [Namestitev spletne aplikacije (frontend)](#namestitev-spletne-aplikacije-frontend)
 5. [Prijava v sistem](#prijava-v-sistem)
+6. [Povezava z Docker in strežniško storitvijo Azure](#povezava-z-Docker-in-strežniško-storitvijo-Azure)
 
 ## 1. Uvod
 Ta navodila opisujejo, kako namestiti in zagnati spletno aplikacijo TriWave ter se prijaviti v sistem. Namenjena so novim uporabnikom, ki želijo poslušati radijske postaje ali uporabljati funkcije, kot so integracija s Spotifyjem in upravljanje priljubljenih postaj.
@@ -81,3 +82,6 @@ Pred namestitvijo TriWave potrebujete:
    - Po uspešni prijavi boste preusmerjeni na stran z radijskimi postajami (`/stations`).
 4. **Naslednji koraki**:
    - Po prijavi lahko iščete postaje, poslušate radio, povežete Spotify račun ali upravljate priljubljene postaje.
+
+## 6. Povezava z Docker in strežniško storitvijo Azure
+Navodila za namestitev in uporabo za povezavo z Docker aplikacijo in strežniško storitvijo Azure se nahajajo na naslednjem linku --> [Navodila](https://github.com/aleksandra0611/TriWave-Dokumentacija/blob/main/Sistemska%20Administracija/Projektna%20naloga%20Azure/Porocilo.markdown#1-namestitev-aplikacije-v-docker-okolju)
