@@ -1,10 +1,12 @@
 ## Kazalo vsebine
-1. [Uvod](#uvod)
-2. [Predpogoji](#predpogoji)
-3. [Namestitev strežnika (backend)](#namestitev-streznika-backend)
-4. [Namestitev spletne aplikacije (frontend)](#namestitev-spletne-aplikacije-frontend)
-5. [Prijava v sistem](#prijava-v-sistem)
-6. [Povezava z Docker in strežniško storitvijo Azure](#povezava-z-Docker-in-strežniško-storitvijo-Azure)
+1. [Uvod](#1-uvod)
+2. [Predpogoji](#2-predpogoji)
+3. [Namestitev strežnika (backend)](#3-namestitev-strežnika-backend)
+4. [Namestitev spletne aplikacije (frontend)](#4-namestitev-spletne-aplikacije-frontend)
+5. [Prijava v sistem](#5-prijava-v-sistem)
+6. [Povezava z Docker in strežniško storitvijo Azure](#6-povezava-z-Docker-in-strežniško-storitvijo-Azure)
+7. [Domensko specifičen jezik TriWave](#7-domensko-specifičen-jezik-triwave)
+8. [Namizna aplikacija](#8-namizna-aplikacija)
 
 ## 1. Uvod
 Ta navodila opisujejo, kako namestiti in zagnati spletno aplikacijo TriWave ter se prijaviti v sistem. Namenjena so novim uporabnikom, ki želijo poslušati radijske postaje ali uporabljati funkcije, kot so integracija s Spotifyjem in upravljanje priljubljenih postaj.
@@ -85,3 +87,60 @@ Pred namestitvijo TriWave potrebujete:
 
 ## 6. Povezava z Docker in strežniško storitvijo Azure
 Navodila za namestitev in uporabo za povezavo z Docker aplikacijo in strežniško storitvijo Azure se nahajajo na naslednjem linku --> [Navodila](https://github.com/aleksandra0611/TriWave-Dokumentacija/blob/main/Sistemska%20Administracija/Projektna%20naloga%20Azure/Porocilo.markdown#1-namestitev-aplikacije-v-docker-okolju)
+
+## 7. Domensko specifičen jezik TriWave
+Za začetek dela s projektom sledite spodnjim korakom:
+
+1. **Prenos projektne kode**
+   - Obiščite GitHub repozitorij, kjer je shranjena projektna koda.
+   - Prenesite repozitorij z uporabo ukaza git clone:
+git clone https://github.com/aleksandra0611/TriWave-PrevajanjeProgJez
+
+2. **Namestitev potrebnih odvisnosti**
+   - Prepričajte se, da imate nameščeno okolje Java Development Kit (JDK) in IntelliJ IDEA.
+   - Odprite projekt v IntelliJ IDEA:
+   Kliknite na File -> Open in izberite preneseni imenik projekta.
+   - Po odprtju projekta IntelliJ IDEA običajno samodejno zazna in namesti vse potrebne odvisnosti. Če se to ne zgodi, uporabite build.gradle datoteko (odvisno od vašega projekta) za ročno namestitev odvisnosti.
+
+3. **Zagon glavnega programa**
+   - Poiščite glavni vhodni razred (main class) v vašem projektu. Običajno se nahaja v mapi src/main/kotlin ali src/main/java.
+   - Zaženite glavni program.
+   - Glavni program bo prebral vhodne podatke in jih pretvoril v želene oblike v GeoJSON formatu.
+
+4. **Preverjanje delovanja**
+   - Preverite, ali se podatki pravilno pretvorijo v GeoJSON format.
+   - Za dodatno preverjanje uporabite priložene testne primere ali dodajte svoje testne primere.
+
+5. **Uporaba pridobljenih podatkov v geojson.io**
+   - Pridobljene GeoJSON podatke lahko uporabite in preizkusite na spletni strani [geojson.io](https://geojson.io/#map=2/0/20).
+   - Obiščite spletno stran, prilepite GeoJSON podatke in preverite njihov prikaz na zemljevidu.
+
+S temi koraki boste lahko uspešno začeli z delom na projektu. 
+
+## 8. Namizna Aplikacija
+1. **Kloniranje repozitorija**
+   - Najprej klonirajte repozitorij iz GitHub-a na vaš lokalni računalnik. V terminalu zaženite naslednji ukaz:
+ git clone https://github.com/aleksandra0611/TriWave-PrincipiProgJez/tree/development
+
+
+
+2. **Namestitev potrebne programske opreme**
+   - Preden zaženete scraper, boste morali namestiti nekaj programske opreme:
+      - JDK (Java Development Kit): Prepričajte se, da imate nameščen JDK 8 ali novejši. Lahko ga prenesete in namestite iz uradne strani [Oracle JDK](https://www.oracle.com/java/technologies/javase-downloads.html) ali uporabite alternativni JDK, kot je [OpenJDK](https://openjdk.java.net/).
+      - Gradle: Projekt uporablja Gradle za gradnjo in upravljanje odvisnosti. Gradle lahko namestite z 
+prenesitve namestitvenega programa iz uradne spletne strani [Gradle](https://gradle.org/install/).
+      - MongoDB: Podatki se shranjujejo v MongoDB bazo podatkov. Prepričajte se, da imate nameščen MongoDB strežnik. Navodila za namestitev so na voljo na uradni [MongoDB strani](https://docs.mongodb.com/manual/installation/).
+
+3. **Konfiguracija**
+   - Preden zaženete scraper, preverite konfiguracijo in prilagodite, če je potrebno.
+   - Nastavitve MongoDB
+      - Prepričajte se, da je MongoDB strežnik zagnan in deluje na privzetem naslovu (localhost:27017). Če MongoDB deluje na drugem naslovu ali portu, posodobite ustrezne nastavitve v kodi.
+   - Odvisnosti projekta
+      - Projektne odvisnosti so določene v datoteki build.gradle. Gradle bo samodejno prenesel potrebne knjižnice ob prvem zagonu projekta.
+
+4. **Zagon scraperja**
+   - Ko so vse zgornje zahteve izpolnjene, lahko zaženete scraper.
+
+5. **Opombe**
+   - Če naletite na težave, preverite, ali so vse odvisnosti pravilno nameščene in ali je MongoDB strežnik zagnan.
+   - Za podrobnejše informacije o uporabi Gradle-a in odpravljanju napak obiščite [Gradle dokumentacijo](https://docs.gradle.org/current/userguide/userguide.html).
