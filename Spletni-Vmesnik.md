@@ -1,1 +1,0 @@
-Celotno dokumentacjo spletnega vmesnika in njegovo delovanje lahko najdemo na tej povezavi: [Dokumentacija](https://github.com/aleksandra0611/TriWave-Dokumentacija/blob/main/Spletno%20Programiranje/Dokumentacija.md)
