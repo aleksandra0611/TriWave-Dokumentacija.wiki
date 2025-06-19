@@ -1,31 +1,31 @@
 ## Kazalo vsebine
-1. [Uvod](#uvod)
+1. [Uvod](#1-uvod)
 
-   1.1 [Namen](#namen)
+   1.1 [Namen](#11-namen)
 
-   1.2 [Ciljna publika](#ciljna-publika)
+   1.2 [Ciljna publika](#12-ciljna-publika)
 
-   1.3 [Namen uporabe](#namen-uporabe)
+   1.3 [Namen uporabe](#13-namen-uporabe)
 
-   1.4 [Obseg izdelka](#obseg-izdelka)
+   1.4 [Obseg izdelka](#14-obseg-izdelka)
 
-   1.5 [Definicije in kratice](#definicije-in-kratice)
+   1.5 [Definicije in kratice](#15-definicije-in-kratice)
 
-2. [Splošen opis](#splosen-opis)
+2. [Splošen opis](#2-splošen-opis)
 
-   2.1 [Potrebe uporabnikov](#potrebe-uporabnikov)
+   2.1 [Potrebe uporabnikov](#21-potrebe-uporabnikov)
 
-   2.2 [Predpostavke in odvisnosti](#predpostavke-in-odvisnosti)
+   2.2 [Predpostavke in odvisnosti](#22-predpostavke-in-odvisnosti)
 
-3. [Značilnosti in zahteve sistema](#znacilnosti-in-zahteve-sistema)
+3. [Značilnosti in zahteve sistema](#3-značilnosti-in-zahteve-sistema)
 
-   3.1 [Funkcionalne zahteve](#funkcionalne-zahteve)
+   3.1 [Funkcionalne zahteve](#31-funkcionalne-zahteve)
 
-   3.2 [Zahteve za zunanje vmesnike](#zahteve-za-zunanje-vmesnike)
+   3.2 [Zahteve za zunanje vmesnike](#32-zahteve-za-zunanje-vmesnike)
 
-   3.3 [Značilnosti sistema](#znacilnosti-sistema)
+   3.3 [Značilnosti sistema](#33-značilnosti-sistema)
 
-   3.4 [Nefunkcionalne zahteve](#nefunkcionalne-zahteve)
+   3.4 [Nefunkcionalne zahteve](#34-nefunkcionalne-zahteve)
 
 ## 1. Uvod
 
